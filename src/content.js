@@ -18,7 +18,7 @@ export const FOUNDERS = [
     alternateNames: ["Asamoah Isaac"],
     role: "Founder & CEO",
     bio: "Isaac Asamoah leads technical direction and development at IJW Labs. His work spans responsive websites, full-stack applications and interactive web experiences.",
-    profileUrl: "https://asamoahisaac.netlify.app/",
+    profileUrl: "https://isaacasamoah.com/",
     profileLabel: "View Isaac's portfolio",
     linkedinUrl: "https://www.linkedin.com/in/isaac-asamoah-aba780440/",
   },
